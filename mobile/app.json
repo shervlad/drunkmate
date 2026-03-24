@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "DrunkMate",
+    "slug": "drunkmate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a0a2e"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      },
+      "package": "com.drunkmate.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "VIBRATE",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "DrunkMate needs location to find nearby drunks.",
+          "locationAlwaysPermission": "DrunkMate needs background location to alert you when a kindred drunk is nearby.",
+          "locationWhenInUsePermission": "DrunkMate needs location to find nearby drunks."
+        }
+      ]
+    ],
+    "scheme": "drunkmate",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

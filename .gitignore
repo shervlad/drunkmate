@@ -1,0 +1,42 @@
+# APK binaries
+*.apk
+*.aab
+
+# Android build artifacts
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/.gradle/
+mobile/android/.kotlin/
+mobile/android/local.properties
+
+# Signing keystores (keep out of version control)
+*.keystore
+*.jks
+
+# React Native / Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/.expo-shared/
+
+# Python
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/.venv/
+backend/venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Docker volumes
+postgres_data/
+redis_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
